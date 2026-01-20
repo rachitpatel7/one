@@ -1,1 +1,2 @@
 this is my 2nd file for the git
+adding more content to the 2nd file
