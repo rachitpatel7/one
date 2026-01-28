@@ -3,3 +3,4 @@ adding more content to the 2nd file
 no worries about the changes
 
 lets show the power of merge conflicts
+Another narketting session added to the file
